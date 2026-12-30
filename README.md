@@ -35,10 +35,10 @@ The project aims to make code translation easier by allowing users to select the
 4. Click the Convert button.
 5. Get the translated code in your selected language.
 
-[## 📸 Project Preview
+## 📸 Project Preview
 
-<!-- Add screenshots of your application here -->
-](https://github.com/Codewith-Pranavag/cpp-to-python-translator/issues/1#issue-7380114908)
+https://github.com/user-attachments/assets/YOUR-VIDEO-ID
+
 ## 🧪 Testing
 
 The translator can be tested using different programming concepts:
