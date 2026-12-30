@@ -37,7 +37,7 @@ The project aims to make code translation easier by allowing users to select the
 
 ## 📸 Project Preview
 
-[https://github.com/user-attachments/assets/YOUR-VIDEO-ID](https://github.com/Codewith-Pranavag/cpp-to-python-translator/issues/1#issue-7380114908)
+[LINK TO THE DEMO](https://github.com/Codewith-Pranavag/cpp-to-python-translator/issues/1#issue-7380114908)
 
 ## 🧪 Testing
 
