@@ -1,5 +1,4 @@
-﻿# cpp-to-python-translator
-# 🔄 Multi-Language Code Translator
+﻿# 🔄 Multi-Language Code Translator
 
 A simple and user-friendly code translator that converts programs between **Python, C++, and Java**.
 
